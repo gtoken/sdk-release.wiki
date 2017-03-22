@@ -1,4 +1,4 @@
-This page lists GToken latest SDKs for game studios.
+This page lists released GToken SDKs for game studios.
 
 | Name        | Link           | Note  |
 | --------------- |:-------------:| ----- |
