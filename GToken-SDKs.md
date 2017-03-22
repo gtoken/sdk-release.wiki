@@ -2,7 +2,7 @@ This page lists released GToken SDKs for game studios.
 
 | Name        | Link           | Note  |
 | --------------- |:-------------:| ----- |
-| Android Eclipse SDK      | http://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.1.9.0-AN-2017-03-21-NO-IAP.zip |  |
+| Android Eclipse SDK      | http://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.1.9.0-AN-2017-03-21-NO-IAP.zip | Upgrading from older versions: http://sdk.playtoken.com/dist/android/Migrating%20from%20version%202.0.8.x%20to%202.0.9.x_2.1.9.x%20and%20higher.pdf |
 | Android Eclipse SDK with IAP | http://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.1.9.0-AN-2017-03-21.zip |  |
 | Android SDK      | http://sdk.playtoken.com/dist/android/GoPlaySDK-2.1.9.0-NO-IAP.zip |  |
 | Android SDK with IAP | http://sdk.playtoken.com/dist/android/GoPlaySDK-2.1.9.0.zip |  |
